@@ -189,5 +189,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/ranthambore-price%20(1).html",
+      "destination": "/ranthambore-price.html",
+      "permanent": true
+    }
   ]
 }
