@@ -1,0 +1,1 @@
+Pnputil /add-driver "%~dp0RtLeJF.inf" /install
