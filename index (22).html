@@ -2,7 +2,7 @@
 
 <html class="scroll-smooth" lang="en">
 <head>
-<script defer src="rj-events.js" data-source="website_link"></script>
+<script defer src="rj-events.js?v=consent-v2" data-source="website_link"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Ranthambore National Park Safari Booking | Rooted Journeys</title>
@@ -42,7 +42,7 @@
 }
 </style>
 <link href="cinematic-v3.css?v=20261201" rel="stylesheet"/>
-<link as="image" fetchpriority="high" href="tiger.webp" rel="preload"/><link href="cover.css" rel="stylesheet"/><link href="restore.css" rel="stylesheet"/><script defer="" src="motion.js"></script><link href="planning.css" rel="stylesheet"/><script defer="" src="planner.js"></script>
+<link as="image" fetchpriority="high" href="tiger.webp" rel="preload"/><link href="cover.css" rel="stylesheet"/><link href="restore.css?v=consent-v2" rel="stylesheet"/><script defer="" src="motion.js"></script><link href="planning.css" rel="stylesheet"/><script defer="" src="planner.js"></script>
 <style id="rj-mobile-booking">
 /* Booking and quick contacts • this update travels with index.html. */
 .home .float.rj-contact {
@@ -1120,21 +1120,8 @@
         });
     </script>
 </div>
-<div hidden="" id="rjAnalyticsNotice" style="position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#1E3524;color:white;padding:16px;font-size:14px;box-shadow:0 -2px 12px #0003">
-<p>We use optional Google Analytics to measure website visits and enquiry button clicks. <a href="privacy-policy.html" style="text-decoration:underline">Privacy policy</a>.</p>
-<button id="rjAccept" style="background:white;color:#1E3524;padding:8px 14px;margin:8px 8px 0 0;border-radius:6px" type="button">Accept analytics</button>
-<button id="rjDecline" style="border:1px solid white;padding:8px 14px;border-radius:6px" type="button">Decline</button>
-</div>
-<button id="rjSettings" style="position:fixed;bottom:8px;left:8px;z-index:41;background:#1E3524;color:white;padding:5px 9px;border-radius:6px;font-size:11px" type="button">Privacy settings</button>
-<script>
-(function(){
- const notice=document.getElementById('rjAnalyticsNotice');
- try{notice.hidden=!!localStorage.getItem('rj_analytics');}catch(e){notice.hidden=false;}
- document.getElementById('rjSettings').onclick=function(){notice.hidden=false;};
- document.getElementById('rjAccept').onclick=function(){try{localStorage.setItem('rj_analytics','yes');}catch(e){} notice.hidden=true;window.rjStartAnalytics?.();};
- document.getElementById('rjDecline').onclick=function(){try{localStorage.setItem('rj_analytics','no');}catch(e){} notice.hidden=true;window.rjStopAnalytics?.();window['ga-disable-G-JB68TYJCW5']=true; if(window.rjAnalyticsStarted) location.reload();};
-})();
-</script>
+<div hidden id="rjAnalyticsNotice" role="region" aria-labelledby="rjPrivacyTitle"></div>
+<button hidden type="button" id="rjSettings" aria-controls="rjAnalyticsNotice">Privacy settings</button>
 <style>.rj-social-float{position:fixed;right:26px;bottom:88px;z-index:35;display:flex;flex-direction:column;gap:8px}.rj-social-float a{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#123524;color:white;box-shadow:0 2px 8px #0004;border:1px solid #d4af37}.rj-social-float svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}.rj-social-float a[aria-label="Instagram"]{background:#c13584}.rj-social-float a[aria-label="Facebook"]{background:#1877f2}.rj-social-float a:focus-visible{outline:3px solid #d4af37}.rj-extra{max-width:960px;margin:24px auto;padding:24px;background:#faf8f4;color:#123524;border:1px solid #ddd5c5;border-radius:16px}.rj-extra a{color:#245c43;text-decoration:underline}.rj-extra iframe{width:100%;height:280px;border:0;border-radius:12px}.rj-footer-social{padding:12px;text-align:center;font-size:14px}.rj-footer-social a{color:inherit;text-decoration:underline}</style><div class="float rj-contact" role="group" aria-label="Contact Rooted Journeys"><a aria-label="Call now, Rooted Journeys" href="tel:+919216432486"><svg aria-hidden="true" class="ic phone" viewBox="0 0 24 24"><path d="M5 3H8L10 8L7.5 10.5Q9 14.5 13.5 16.5L16 14L21 16V19Q21 22 16 20.5Q5 17 3.5 7Q3 3 5 3Z"></path></svg><span class="tap-label">Call now</span><svg class="tap-hand" viewBox="0 0 42 46" aria-hidden="true" focusable="false"><g fill="none" stroke="#ffd48a" stroke-width="2.6" stroke-linecap="round"><path d="M6.5 8 3.8 5M13 5V1.8M19.5 8l3-3"/></g><g stroke="#0c291e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path fill="#fffaf0" d="M14 38c-3-3-5.4-6-9.7-12Q2 22 5.6 20.9c1.8-.5 4.1 2.1 5.3 3.7V12a3 3 0 0 1 6 0v7.3c1.3-2.9 5.6-2.8 6.2.8 1.7-3.1 6-1.6 6 1.2 2-2.5 6-.7 6 2.4 0 6.8-.4 9.2-4.3 14.3Z"/><path d="M17 19.2v4m6-3.3v4m6-2.9v4" fill="none"/><rect x="12.8" y="37" width="19.3" height="6.4" rx="2" fill="#f2c781"/></g></svg></a><a aria-label="WhatsApp" href="https://wa.me/919216432486?text=Hello%20Rooted%20Journeys%2C%20I%20would%20like%20a%20quote%20for%20Ranthambore%20Safari%20assistance." rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i><span class="tap-label">WhatsApp</span><svg class="tap-hand" viewBox="0 0 42 46" aria-hidden="true" focusable="false"><g fill="none" stroke="#ffd48a" stroke-width="2.6" stroke-linecap="round"><path d="M6.5 8 3.8 5M13 5V1.8M19.5 8l3-3"/></g><g stroke="#0c291e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"><path fill="#fffaf0" d="M14 38c-3-3-5.4-6-9.7-12Q2 22 5.6 20.9c1.8-.5 4.1 2.1 5.3 3.7V12a3 3 0 0 1 6 0v7.3c1.3-2.9 5.6-2.8 6.2.8 1.7-3.1 6-1.6 6 1.2 2-2.5 6-.7 6 2.4 0 6.8-.4 9.2-4.3 14.3Z"/><path d="M17 19.2v4m6-3.3v4m6-2.9v4" fill="none"/><rect x="12.8" y="37" width="19.3" height="6.4" rx="2" fill="#f2c781"/></g></svg></a></div><script>(()=>{const track=document.querySelector('.rj-ex-track');if(!track)return;document.querySelectorAll('[data-rj-dir]').forEach(b=>b.addEventListener('click',()=>track.scrollBy({left:Number(b.dataset.rjDir)*(track.firstElementChild.offsetWidth+18),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})));if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('rj-enter');observer.unobserve(e.target)}}),{threshold:.15});track.querySelectorAll('article').forEach(a=>observer.observe(a))}})();</script>
 <script>
 (()=>{
@@ -1162,11 +1149,6 @@
  position()
  if(small.addEventListener) small.addEventListener('change',position)
  else small.addListener?.(position)
- settings.addEventListener('click',()=>{
-   if(!small.matches)return
-   consent.scrollIntoView({behavior:'instant',block:'center'})
-   document.getElementById('rjAccept').focus({preventScroll:true})
- })
  if('IntersectionObserver' in window){
    new IntersectionObserver(([entry])=>contact.classList.toggle('is-small',!entry.isIntersecting)).observe(hero)
  }
