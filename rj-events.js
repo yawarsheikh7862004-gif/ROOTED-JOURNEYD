@@ -103,7 +103,8 @@
     const script = document.createElement('script');
     script.async = true;
     script.referrerPolicy = 'origin';
-    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + ga;
+    // Bootstrap the Ads destination directly; GA4 remains configured on the same tag.
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + ads;
     document.head.appendChild(script);
   }
 
