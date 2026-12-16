@@ -37,8 +37,8 @@
     try {
       const raw = localStorage.getItem(preference);
       if (raw === null) {
-        // The old banner never asked about advertising.
-        return {analytics: localStorage.getItem(legacy) === 'yes', advertising: false};
+        // Require fresh consent for new purposes; do not migrate legacy grants.
+        return none;
       }
       const saved = JSON.parse(raw);
       if (typeof saved?.analytics === 'boolean' && typeof saved.advertising === 'boolean') {
