@@ -1,4 +1,4 @@
-/* Rooted Journeys — one opt-in Google tag for GA4 and Google Ads. */
+/* Rooted Journeys — Advanced Consent Mode v2 for GA4 and Google Ads. */
 (() => {
   'use strict';
   if (window.rjMeasurementInstalled) return;
@@ -14,9 +14,6 @@
   const legacy = 'rj_analytics';
   const none = {analytics: false, advertising: false};
   let choice = none;
-  let initialized = false;
-  let gaConfigured = false;
-  let adsConfigured = false;
 
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function gtag() { window.dataLayer.push(arguments); };
@@ -64,45 +61,50 @@
     } catch (_) {}
   }
 
+  // Advanced Consent Mode. The Google tag enforces denied storage, including
+  // for cookieless measurement. Only an explicit choice can change the defaults.
+  tag('set', 'ads_data_redaction', true);
+  tag('set', 'url_passthrough', false);
+  tag('set', 'allow_google_signals', false);
+  tag('set', 'user_data', {});
+
   function apply(next) {
     const old = choice;
     choice = next;
-    window['ga-disable-' + ga] = !next.analytics;
-    if (next.saved || old.analytics || old.advertising || next.analytics || next.advertising) {
+    if (next.saved || next.analytics !== old.analytics || next.advertising !== old.advertising) {
       tag('consent', 'update', signals(next));
     }
     if (old.analytics && !next.analytics) clearCookies(/^_ga(?:_JB68TYJCW5)?$/);
-    if (old.advertising && !next.advertising) clearCookies(/^_gcl_[a-zA-Z0-9_]+$/);
-    if (!next.analytics && !next.advertising) return;
+    if (old.advertising && !next.advertising) {
+      clearCookies(/^_gcl_[a-zA-Z0-9_]+$/);
+      try { localStorage.removeItem('_gcl_ls'); } catch (_) {}
+    }
+  }
 
-    // Basic Consent Mode. Load one tag only after at least one opt-in.
-    if (!initialized) {
-      initialized = true;
-      tag('js', new Date());
-      if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
-        const script = document.createElement('script');
-        script.async = true;
-        script.src = 'https://www.googletagmanager.com/gtag/js?id=' + (next.analytics ? ga : ads);
-        document.head.appendChild(script);
-      }
-    }
-    if (next.analytics && !gaConfigured) {
-      gaConfigured = true;
-      const gaConfig = {
-        allow_google_signals: false,
-        allow_ad_personalization_signals: false,
-        page_location: location.origin + location.pathname
-      };
-      if (options.enhanced === 'off') gaConfig.enhanced_measurement = false;
-      tag('config', ga, gaConfig);
-    }
-    if (next.advertising && !adsConfigured) {
-      adsConfigured = true;
-      tag('config', ads, {
-        send_page_view: false,
-        allow_ad_personalization_signals: false
-      });
-    }
+  // Restore preferences synchronously before either destination starts. Never
+  // include query strings, fragments, form values or link targets in events.
+  apply(readChoice());
+  let referrer = '';
+  try { referrer = new URL(document.referrer).origin; } catch (_) {}
+  const page = {
+    page_location: location.origin + location.pathname,
+    page_referrer: referrer,
+    allow_ad_personalization_signals: false,
+    allow_enhanced_conversions: false
+  };
+  // Apply to the shared tag as well as each destination to strip URL parameters.
+  tag('set', page);
+  tag('js', new Date());
+  const gaConfig = {...page, allow_google_signals: false};
+  if (options.enhanced === 'off') gaConfig.enhanced_measurement = false;
+  tag('config', ga, gaConfig);
+  tag('config', ads, {...page, send_page_view: false});
+  if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+    const script = document.createElement('script');
+    script.async = true;
+    script.referrerPolicy = 'origin';
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + ga;
+    document.head.appendChild(script);
   }
 
   const notice = document.getElementById('rjAnalyticsNotice');
@@ -111,16 +113,17 @@
   notice.innerHTML = `
     <strong id="rjPrivacyTitle">Optional cookies</strong> · <a href="privacy-policy.html">Privacy policy</a>
     <label><input type="checkbox" id="rjAnalyticsChoice" autocomplete="off">
-      <span><strong>Analytics</strong>Google Analytics measures visits and enquiry clicks.</span>
+      <span><strong>Analytics</strong>Allow Google Analytics cookies for visits and enquiry clicks.</span>
     </label>
     <label><input type="checkbox" id="rjAdsChoice" autocomplete="off">
-      <span><strong>Advertising measurement</strong>Google Ads uses cookies and ad click data to measure phone and WhatsApp clicks. No personalised ads.</span>
+      <span><strong>Advertising measurement</strong>Allow Google Ads cookies and ad click data to measure phone and WhatsApp clicks. No personalised ads.</span>
     </label>
+    <p>Google receives limited cookieless signals even if you reject both options.</p>
     <div class="rj-actions">
       <button id="rjAccept" type="button">Save choices</button>
       <button id="rjDecline" type="button">Reject all</button>
     </div>
-    <p id="rjStorageError" role="status" hidden>We couldn’t save your choices. Optional measurement is off on this page.</p>`;
+    <p id="rjStorageError" role="status" hidden>We couldn’t save your choices. Optional cookies are off on this page.</p>`;
   const analyticsBox = document.getElementById('rjAnalyticsChoice');
   const adsBox = document.getElementById('rjAdsChoice');
   const decline = document.getElementById('rjDecline');
@@ -149,7 +152,7 @@
       localStorage.setItem(preference, JSON.stringify(next));
       try { localStorage.removeItem(legacy); } catch (_) {}
     } catch (_) {
-      // Do not enable tracking when the choice cannot be recorded.
+      // Keep storage denied when the choice cannot be recorded.
       try { localStorage.removeItem(legacy); localStorage.removeItem(preference); } catch (_) {}
       apply(none);
       error.hidden = false;
@@ -164,7 +167,7 @@
   }
   function sync() {
     const stored = readChoice();
-    apply(stored);
+    if (stored.analytics !== choice.analytics || stored.advertising !== choice.advertising) apply(stored);
     show(!stored.saved);
   }
   settings.hidden = false;
@@ -178,29 +181,26 @@
   window.addEventListener('pageshow', e => { if (e.persisted) sync(); });
 
   function gaEvent(name, origin) {
-    if (!choice.analytics) return;
     tag('event', name, {send_to: ga, contact_source: origin, transport_type: 'beacon'});
   }
   function contact(control, channel, origin, previousEvent) {
-    if (!control || (!choice.analytics && !choice.advertising)) return;
+    if (!control) return;
     // One dispatch per action, including double taps on an icon and its label.
     const now = performance.now();
     if (lastClick.has(control) && now - lastClick.get(control) < 1000) return;
     lastClick.set(control, now);
-    if (choice.advertising) {
-      // A unique, non-personal ID lets Ads deduplicate retries of this click.
-      let id;
-      try { id = window.crypto.randomUUID(); } catch (_) {
-        id = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
-      }
-      tag('event', 'conversion', {
-        send_to: target,
-        transaction_id: id,
-        transport_type: 'beacon'
-      });
+    // A one-use transaction ID also covers Google's own consent-update retries.
+    let id;
+    try { id = window.crypto.randomUUID(); } catch (_) {
+      id = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
     }
+    tag('event', 'conversion', {
+      send_to: target,
+      transaction_id: id,
+      transport_type: 'beacon'
+    });
     gaEvent(channel, origin);
-    if (previousEvent) gaEvent(previousEvent, origin);
+    if (choice.analytics && previousEvent) gaEvent(previousEvent, origin);
   }
 
   // Only the three existing, validated form handlers call this before opening
@@ -221,7 +221,7 @@
   function onContactClick(event) {
     if (event.type === 'auxclick' && event.button !== 1) return;
     const el = event.target.closest?.('a[href],button#zoneSelectBtn');
-    if (!el || (!choice.analytics && !choice.advertising)) return;
+    if (!el) return;
     if (el.id === 'zoneSelectBtn') {
       if (event.type === 'click' && !el.disabled) contact(el, 'whatsapp_click', 'zone_selector');
       return;
@@ -232,11 +232,11 @@
         (['https:', 'http:'].includes(el.protocol) &&
          /^(?:wa\.me|(?:www\.|api\.|web\.)?whatsapp\.com)$/i.test(el.hostname))) {
       contact(el, 'whatsapp_click', el.id === 'calcWhatsAppBtn' ? 'calculator' : source);
-    } else if (el.protocol === 'mailto:' && options.email === 'on') {
+    } else if (choice.analytics && el.protocol === 'mailto:' && options.email === 'on') {
       gaEvent('email_click', source);
     }
   }
   document.addEventListener('click', onContactClick, {capture: true, passive: true});
   document.addEventListener('auxclick', onContactClick, {capture: true, passive: true});
-  sync();
+  show(!choice.saved);
 })();
