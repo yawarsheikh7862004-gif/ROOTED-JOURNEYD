@@ -194,10 +194,14 @@
     try { id = window.crypto.randomUUID(); } catch (_) {
       id = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
     }
+    // Dispatch directly to the configured Google Ads destination. Keep the
+    // request independent of GA4 event routing and avoid personal data.
     tag('event', 'conversion', {
       send_to: target,
       transaction_id: id,
-      transport_type: 'beacon'
+      transport_type: 'beacon',
+      allow_ad_personalization_signals: false,
+      allow_enhanced_conversions: false
     });
     gaEvent(channel, origin);
     if (choice.analytics && previousEvent) gaEvent(previousEvent, origin);
