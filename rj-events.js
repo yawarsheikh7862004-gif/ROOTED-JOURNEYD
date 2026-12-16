@@ -37,8 +37,8 @@
     try {
       const raw = localStorage.getItem(preference);
       if (raw === null) {
-        // The old banner never asked about advertising.
-        return {analytics: localStorage.getItem(legacy) === 'yes', advertising: false};
+        // Legacy consent did not cover the new purposes: require a fresh choice.
+        return none;
       }
       const saved = JSON.parse(raw);
       if (typeof saved?.analytics === 'boolean' && typeof saved.advertising === 'boolean') {
