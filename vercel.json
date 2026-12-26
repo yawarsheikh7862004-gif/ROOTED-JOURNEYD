@@ -1,210 +1,110 @@
 {
-  "headers": [
-    {
-      "source": "/ranthambore-jeep-small.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-jeep.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-canter.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
-      "source": "/rooted-journeys-logo.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
-      "source": "/site.css",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-hero-640.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-hero-1200.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-tiger-640.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-tiger-1200.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-tiger-v2-1200.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-hero-v2-800.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-canter-v2.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-hero-v2-640.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-tiger-v2-640.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-hero-v2-1200.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/rooted-journeys-logo-v2.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-hero-v2-480.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-jeep-v2.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-jeep-small-v2.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/ranthambore-tiger-v2-480.webp",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    }
-  ],
+  "cleanUrls": false,
   "redirects": [
     {
-      "source": "/ranthambore-price%20(1).html",
+      "source": "/packages.html",
+      "destination": "/safari-options.html",
+      "permanent": true
+    },
+    {
+      "source": "/safari-experience.html",
+      "destination": "/safari-options.html",
+      "permanent": true
+    },
+    {
+      "source": "/wild-escape.html",
+      "destination": "/safari-options.html",
+      "permanent": true
+    },
+    {
+      "source": "/trails-of-the-tiger.html",
+      "destination": "/safari-options.html",
+      "permanent": true
+    },
+    {
+      "source": "/into-the-wilderness.html",
+      "destination": "/safari-options.html",
+      "permanent": true
+    },
+    {
+      "source": "/rajasthan-wildlife-odyssey.html",
+      "destination": "/safari-options.html",
+      "permanent": true
+    },
+    {
+      "source": "/custom-safari-packages.html",
+      "destination": "/safari-options.html",
+      "permanent": true
+    },
+    {
+      "source": "/destinations.html",
+      "destination": "/safari-options.html",
+      "permanent": true
+    },
+    {
+      "source": "/prices.html",
       "destination": "/ranthambore-price.html",
       "permanent": true
     },
     {
-      "source": "/ranthambore-tatkal-booking.html",
-      "destination": "/ranthambore-advance-booking.html",
-      "permanent": false
+      "source": "/ranthambore-safari-prices.html",
+      "destination": "/ranthambore-price.html",
+      "permanent": true
     },
     {
-      "source": "/ranthambore-current-booking.html",
+      "source": "/ranthambore-national-park.html",
+      "destination": "/ranthambore.html",
+      "permanent": true
+    },
+    {
+      "source": "/ranthambore-safari-booking.html",
+      "destination": "/ranthambore.html",
+      "permanent": true
+    },
+    {
+      "source": "/jhalana-leopard-safari.html",
+      "destination": "/jhalana.html",
+      "permanent": true
+    },
+    {
+      "source": "/jhalana-safari-booking.html",
+      "destination": "/jhalana.html",
+      "permanent": true
+    },
+    {
+      "source": "/booking-procedure.html",
+      "destination": "/how-booking-works.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact-us.html",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about-us.html",
+      "permanent": true
+    },
+    {
+      "source": "/terms-and-conditions.html",
+      "destination": "/terms-conditions.html",
+      "permanent": true
+    },
+    {
+      "source": "/current-booking.html",
+      "destination": "/ranthambore-current-booking.html",
+      "permanent": true
+    },
+    {
+      "source": "/advance-booking.html",
       "destination": "/ranthambore-advance-booking.html",
-      "permanent": false
+      "permanent": true
+    },
+    {
+      "source": "/jhalana-safari-price.html",
+      "destination": "/jhalana-price.html",
+      "permanent": true
     }
   ]
 }

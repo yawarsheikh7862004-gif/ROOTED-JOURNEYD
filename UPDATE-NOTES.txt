@@ -1,0 +1,4 @@
+ATELIER — menu typography refinement
+Base: ATELIER_Targeted_Refinements_v2.zip
+Added oversized, alternating italic/roman editorial menu links, slightly angled typography, hover arrow, improved overlay depth, mobile sizing, and visible cursor-following eyes. Existing site pages, forms, hero, jeep road, shift section, and policies were left in place.
+Important: tiger roar remains a synthesized sound; browser testing and official fee/timing verification remain required.

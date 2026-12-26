@@ -1,0 +1,386 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap');
+body{background-image: linear-gradient(135deg, #14271f, #263b2d 55%, #101d18);rotate(25)'%3E%3Cellipse cx='20' cy='28' rx='13' ry='10'/%3E%3Ccircle cx='4' cy='13' r='5'/%3E%3Ccircle cx='15' cy='5' r='5.5'/%3E%3Ccircle cx='28' cy='6' r='5.5'/%3E%3Ccircle cx='38' cy='16' r='5'/%3E%3C/g%3E%3Cuse href='%23p' transform='translate(90 130)'/%3E%3C/svg%3E")!important}
+h1,h2,h3,.wm button,.wm a{font-family:'Bricolage Grotesque',sans-serif!important;font-weight:800!important;letter-spacing:-.02em}
+main h2{font-size:clamp(2.2rem,6vw,4.4rem)!important;line-height:1}
+.nav-toggle,#site-navigation{display:none!important}
+.mb{font:800 1rem 'Bricolage Grotesque',sans-serif;background:#f4a62a;color:#22160a;border:2px solid #22160a;border-radius:40px;padding:10px 20px;box-shadow:3px 3px 0 #22160a;cursor:pointer;margin-left:8px}
+.wm{position:fixed;inset:0;z-index:999;background:#153c2c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='260' fill='%23c4691c' fill-opacity='.13'%3E%3Cg id='p' transform='translate(30 30) rotate(25)'%3E%3Cellipse cx='20' cy='28' rx='13' ry='10'/%3E%3Ccircle cx='4' cy='13' r='5'/%3E%3Ccircle cx='15' cy='5' r='5.5'/%3E%3Ccircle cx='28' cy='6' r='5.5'/%3E%3Ccircle cx='38' cy='16' r='5'/%3E%3C/g%3E%3Cuse href='%23p' transform='translate(90 130)'/%3E%3C/svg%3E");clip-path:circle(0 at 95% 5%);visibility:hidden;transition:.6s;overflow:auto;padding:80px 6vw}
+.wm.on{clip-path:circle(150% at 95% 5%);visibility:visible}
+.wm a{display:block;color:#fff3da;font-size:clamp(2rem,7vw,4rem);line-height:1.2;text-decoration:none}.wm a:hover{color:#f4a62a;transform:translateX(12px)}
+.wm button{position:fixed;top:20px;right:20px}
+.wh{position:relative;overflow:hidden;background:linear-gradient(#f9c66b,#f6e3bd 70%);color:#22160a;text-align:center;padding:50px 16px 0}
+.wh h1{font-size:clamp(3rem,11vw,8.5rem);line-height:.92;margin:0;color:#22160a}
+.st{display:inline-block;background:#fff;color:#22160a;border:2px solid #22160a;border-radius:30px;padding:7px 14px;margin:5px;font-weight:700;transform:rotate(-3deg);box-shadow:3px 3px 0 #22160a}.st:nth-child(even){transform:rotate(3deg);background:#ffdf7e}
+.sc{position:relative;height:clamp(250px,45vw,480px);max-width:1000px;margin:auto}
+.sc svg{position:absolute;bottom:0;left:0;width:100%;height:100%}
+.sc img{position:absolute;bottom:25px;width:42%;height:75%;object-fit:cover;border-radius:999px 999px 20px 20px;border:6px solid #fff;animation:br 6s ease-in-out infinite}
+.sc img:nth-of-type(1){left:6%}.sc img:nth-of-type(2){right:6%;height:64%;animation-delay:-3s}
+@keyframes br{50%{transform:translateY(-10px)}}
+.sun{animation:br 8s infinite}
+.road{height:74px;background:#6b4a2b;position:relative;overflow:hidden}.road:after{content:'';position:absolute;top:58px;width:100%;border-top:4px dashed #f6e3bd}
+.road svg{position:absolute;width:110px;bottom:10px;z-index:1;animation:dr 12s linear infinite}@keyframes dr{from{left:-120px}to{left:100%}}
+.ws{padding:60px 6vw;color:#22160a;background:#f6e3bd url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='260' fill='%23c4691c' fill-opacity='.13'%3E%3Cg id='p' transform='translate(30 30) rotate(25)'%3E%3Cellipse cx='20' cy='28' rx='13' ry='10'/%3E%3Ccircle cx='4' cy='13' r='5'/%3E%3Ccircle cx='15' cy='5' r='5.5'/%3E%3Ccircle cx='28' cy='6' r='5.5'/%3E%3Ccircle cx='38' cy='16' r='5'/%3E%3C/g%3E%3Cuse href='%23p' transform='translate(90 130)'/%3E%3C/svg%3E")}.ws.dk{background-color:#153c2c;color:#fff3da}.ws h2,.ws h3{color:inherit}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.c{background:#fffaf0;color:#22160a;border:2px solid #22160a;border-radius:22px;padding:18px;box-shadow:5px 5px 0 #22160a}.c img{width:100%;height:220px;object-fit:cover;border-radius:14px}
+.f{max-width:860px;margin:auto;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));text-align:left}
+.f label{font-weight:700;display:block;color:#22160a}.f input,.f select,.f textarea{width:100%;box-sizing:border-box;padding:12px;margin-top:5px;border:2px solid #22160a;border-radius:12px;background:#fff;color:#22160a;font:inherit}
+.f .w{grid-column:1/-1}
+.sk{height:150px;border-radius:20px;position:relative;transition:background .8s;background:#f9c66b;overflow:hidden}.sk i{position:absolute;width:60px;height:60px;border-radius:50%;background:#fff3a0;left:12%;top:25px;transition:.8s}.sk.pm{background:#e4683c}.sk.pm i{left:78%;top:70px;background:#ffd27a}
+.tb{overflow-x:auto}.tb table{width:100%;border-collapse:collapse;background:#fffaf0;color:#22160a}.tb td,.tb th{border:1.5px solid #22160a;padding:10px;text-align:left}
+@media(prefers-reduced-motion:reduce){.wh *,.road svg,.wm{animation:none!important;transition:none!important}}
+.wh h1,.wh h1 *{color:#22160a!important;text-shadow:none!important;font-size:clamp(3.4rem,13vw,8.5rem)!important}.wh p{color:#22160a!important}
+
+/* Homepage form: high-contrast dropdowns and native option menus */
+body:has(.hero) .f select, body:has(.hero) .f input, body:has(.hero) .f textarea,
+body:has(.hero) form select, body:has(.hero) form input:not([type=checkbox]):not([type=radio]), body:has(.hero) form textarea {background:#fffaf0!important;color:#21180d!important;border:1.5px solid #97783d!important;color-scheme:light!important;opacity:1}
+body:has(.hero) select option,body:has(.hero) select optgroup{background:#fffaf0!important;color:#21180d!important}
+body:has(.hero) select:focus-visible{outline:3px solid #d4af67!important;outline-offset:2px}
+
+/* Targeted header spacing and responsive floating-action alignment */
+body .topbar{display:flex;align-items:center;gap:8px!important}
+body .topbar .top-enquire{margin-left:auto!important;flex:0 0 auto}
+body .topbar > .atelier-menu-trigger{margin:0!important;flex:0 0 auto;white-space:nowrap}
+body .fab{display:flex!important;flex-direction:column!important;align-items:center!important;gap:10px!important;right:18px;bottom:18px}
+body .fab > a,body .fab > button{position:relative!important;inset:auto!important;display:grid!important;place-items:center!important;flex:0 0 52px!important;width:52px!important;height:52px!important;min-width:52px!important;min-height:52px!important;max-width:52px!important;max-height:52px!important;padding:0!important;margin:0!important;border-radius:50%!important;line-height:1!important;box-sizing:border-box!important;transform: none;}
+body .fab > a svg,body .fab > button svg{display:block!important;width:24px!important;height:24px!important;flex:none!important;transform:none!important}
+body .fab > a:hover{transform:scale(1.06)!important}
+body .fab > .top:not(.show){visibility:hidden!important;pointer-events:none!important}
+body .nc-grid a[href^="mailto:"]{position:relative;z-index:1;cursor:pointer}
+@media(max-width:700px){body .topbar{gap:6px!important;padding-left:3%!important;padding-right:3%!important}body .topbar .top-enquire{padding:9px 11px!important}body .topbar > .atelier-menu-trigger{padding:9px 11px!important;font-size:12px!important}body .fab{right:12px;bottom:12px;gap:9px!important}body .fab > a,body .fab > button{flex-basis:46px!important;width:46px!important;height:46px!important;min-width:46px!important;min-height:46px!important;max-width:46px!important;max-height:46px!important}body .fab svg{width:22px!important;height:22px!important}}
+
+/* Stable floating actions, independent of entrance animation and global styles. */
+html body > .fab {
+  position: fixed !important;
+  inset: auto max(18px, env(safe-area-inset-right)) max(18px, env(safe-area-inset-bottom)) auto !important;
+  z-index: 80 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  width: 52px !important;
+  max-width: 52px !important;
+  gap: 10px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+  translate: none !important;
+}
+html body > .fab > :is(a,button) {
+  position: relative !important;
+  inset: auto !important;
+  flex: 0 0 52px !important;
+  width: 52px !important;
+  height: 52px !important;
+  min-width: 52px !important;
+  min-height: 52px !important;
+  max-width: 52px !important;
+  max-height: 52px !important;
+  display: grid !important;
+  place-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  box-sizing: border-box !important;
+  transform: none !important;
+  translate: none !important;
+  rotate: none !important;
+  scale: none !important;
+  animation: none !important;
+  transition: box-shadow .2s !important;
+  opacity: 1 !important;
+}
+html body > .fab > :is(a,button) > svg {
+  position: static !important;
+  display: block !important;
+  width: 24px !important;
+  height: 24px !important;
+  margin: 0 !important;
+  transform: none !important;
+}
+html body > .fab > .top:not(.show) { display: none !important; }
+html body > .fab > .top.show { visibility: visible !important; pointer-events: auto !important; }
+
+/* Compact original homepage artwork; keep the same photos, badges and colours. */
+html body.home-expanded main > header.wh {
+  padding: clamp(16px, 2.2vw, 30px) 16px 0 !important;
+  text-align: center !important;
+}
+html body.home-expanded main > header.wh > h1 {
+  color: #22160a !important;
+  text-shadow: none !important;
+  font-size: clamp(44px, 6.4vw, 92px) !important;
+  line-height: 1.02 !important;
+  max-width: none !important;
+  margin: 0 auto 10px !important;
+}
+html body.home-expanded main > header.wh > p {
+  color: #22160a !important;
+  max-width: 72ch !important;
+  margin: 8px auto 12px !important;
+  text-align: center !important;
+}
+html body.home-expanded main > header.wh > p:last-of-type { margin: 14px auto 12px !important; }
+html body.home-expanded main > header.wh > p > a.mb { display: inline-block; margin: 0 !important; }
+html body.home-expanded main > header.wh .sc {
+  height: clamp(240px, 30vw, 400px) !important;
+  margin: 0 auto !important;
+}
+html body.home-expanded main > header.wh .sc img {
+  top: 8px !important;
+  bottom: auto !important;
+  height: 88% !important;
+}
+html body.home-expanded main > header.wh .sc img:nth-of-type(2) {
+  top: 25px !important;
+  height: 80% !important;
+}
+@media (max-width: 700px) {
+  html body > .fab {
+    inset: auto max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) auto !important;
+    width: 46px !important; max-width: 46px !important; gap: 9px !important;
+  }
+  html body > .fab > :is(a,button) {
+    flex-basis: 46px !important; width: 46px !important; height: 46px !important;
+    min-width: 46px !important; min-height: 46px !important;
+    max-width: 46px !important; max-height: 46px !important;
+  }
+  html body > .fab > :is(a,button) > svg { width: 22px !important; height: 22px !important; }
+  html body.home-expanded main > header.wh > h1 { font-size: clamp(42px, 10vw, 62px) !important; }
+  html body.home-expanded main > header.wh .sc { height: clamp(220px, 55vw, 320px) !important; }
+  html body.home-expanded main > header.wh .sc img { top: 8px !important; height: 84% !important; }
+  html body.home-expanded main > header.wh .sc img:nth-of-type(2) { top: 18px !important; height: 78% !important; }
+}
+
+/* Dedicated enquiry page: original visual palette, image and form only. */
+body.enquiry-page .enquiry-shell {
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);
+  max-width:1440px;margin:0 auto;padding:clamp(24px,5vw,72px) clamp(18px,5vw,72px);
+  gap:clamp(22px,4vw,56px);align-items:stretch;
+}
+body.enquiry-page .enquiry-art {
+  position:relative;min-width:0;min-height:580px;overflow:hidden;
+  border-radius:22px;margin:0;isolation:isolate;background:#221b11;
+}
+body.enquiry-page .enquiry-art img {
+  display:block;position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:48% center;border-radius:0;
+}
+body.enquiry-page .enquiry-art figcaption {
+  position:absolute;left:12px;bottom:12px;padding:4px 10px;
+  border-radius:6px;background:#16120de8;font-size:11px;color:#fff;
+}
+body.enquiry-page .enquiry-art figcaption a {color:#fff!important}
+body.enquiry-page .enquiry-panel {
+  min-width:0;background:#16130f;border:1px solid #e8c46a66;
+  border-radius:22px;padding:clamp(18px,3vw,38px);
+}
+html body.enquiry-page .enquiry-panel h1 {
+  color:#f1d58a!important;font-size:clamp(34px,4vw,54px)!important;
+  margin:0 0 24px;line-height:1.05;max-width:none;
+}
+body.enquiry-page .enquiry-form {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px 16px;scroll-margin-top:20px;
+}
+body.enquiry-page .enquiry-form label {
+  display:grid;gap:5px;color:#f8ecd1!important;font-weight:600;font-size:13px;
+}
+body.enquiry-page .enquiry-form :is(input,select,textarea) {
+  width:100%;min-width:0;box-sizing:border-box;background:#fffaf0!important;
+  color:#21180d!important;border:1px solid #baa16e;border-radius:9px;
+  color-scheme:light!important;padding:11px;font-size:16px;line-height:1.4;
+}
+body.enquiry-page .enquiry-form select option {background:#fffaf0;color:#21180d}
+body.enquiry-page .enquiry-form textarea {min-height:68px;resize:vertical}
+body.enquiry-page .enquiry-wide {grid-column:1/-1}
+body.enquiry-page .enquiry-send {
+  width:100%;margin:3px 0 0;min-height:48px;color:#22160a!important;
+}
+body.enquiry-page .enquiry-note {margin:0;color:#d6c79e!important;font-size:12px;text-align:center}
+body.enquiry-page .enquiry-form :is(input,select,textarea):focus-visible {outline:2px solid #e8c46a;outline-offset:2px}
+@media(max-width:760px) {
+  body.enquiry-page .enquiry-shell {grid-template-columns:1fr;gap:15px;padding:16px 14px}
+  body.enquiry-page .enquiry-art {height:clamp(150px,43vw,250px);min-height:0}
+  body.enquiry-page .enquiry-panel {padding:20px 16px}
+  body.enquiry-page .enquiry-form {gap:10px}
+  html body.enquiry-page .enquiry-panel h1 {margin-bottom:18px}
+}
+@media(max-width:360px) {body.enquiry-page .enquiry-form{grid-template-columns:1fr}}
+
+/* Compact dedicated enquiry: preserve every field without requiring long scrolling. */
+body.enquiry-page .enquiry-shell {
+  max-width:1120px;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+  padding:clamp(12px,2.5vw,28px) clamp(14px,3vw,32px);
+  gap:clamp(14px,2vw,24px);
+}
+body.enquiry-page .enquiry-art {min-height:0;border-radius:18px}
+body.enquiry-page .enquiry-panel {padding:clamp(16px,2.3vw,26px);border-radius:18px}
+html body.enquiry-page .enquiry-panel h1 {font-size:clamp(28px,3vw,40px)!important;margin:0 0 14px}
+body.enquiry-page .enquiry-form {gap:8px 12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+body.enquiry-page .enquiry-form label {gap:3px;line-height:1.3;min-width:0}
+body.enquiry-page .enquiry-form :is(input,select,textarea) {
+  margin:0;min-height:42px;padding:8px 10px;line-height:1.25;
+}
+body.enquiry-page .enquiry-options {
+  margin:2px 0 0;border:1px solid #e8c46a55;border-radius:9px;background:#211b12;
+}
+body.enquiry-page .enquiry-options > summary {
+  padding:11px 12px;cursor:pointer;color:#f1d58a!important;font-size:14px;font-weight:700;
+  line-height:1.3;
+}
+body.enquiry-page .enquiry-options > summary span {color:#d6c79e;font-size:12px;font-weight:400}
+body.enquiry-page .enquiry-options-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;padding:0 12px 12px}
+body.enquiry-page .enquiry-send {min-height:44px;padding:10px 12px}
+body.enquiry-page .enquiry-note {line-height:1.3}
+@media(max-width:760px) {
+  body.enquiry-page .enquiry-shell {grid-template-columns:1fr;padding:10px 12px;gap:10px}
+  body.enquiry-page .enquiry-art {height:clamp(88px,27vw,132px);min-height:0}
+  body.enquiry-page .enquiry-art img {object-position:50% 42%}
+  body.enquiry-page .enquiry-art figcaption {left:7px;bottom:7px;padding:2px 6px;font-size:10px}
+  body.enquiry-page .enquiry-panel {padding:13px 12px 15px}
+  html body.enquiry-page .enquiry-panel h1 {margin-bottom:11px;font-size:clamp(26px,7.5vw,32px)!important}
+  body.enquiry-page .enquiry-form {gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.enquiry-page .enquiry-form label {font-size:12px}
+  body.enquiry-page .enquiry-form :is(input,select,textarea) {font-size:16px;padding:7px 8px;min-height:42px}
+  body.enquiry-page .enquiry-options-grid {gap:8px;padding:0 9px 10px}
+}
+
+/* Instagram remains available in the footer on all screen sizes. */
+html body footer a.footer-instagram {
+  display:inline-flex;align-items:center;gap:7px;padding:9px 13px;margin:0;
+  color:#f3e9d0!important;border:1px solid #e8c46a66;border-radius:24px;
+  font-size:13px;line-height:1.4;text-decoration:none;
+}
+html body footer a.footer-instagram:hover {border-color:#e8c46a;color:#fff!important}
+@media(max-width:850px) {
+  /* Mobile: social and call controls above the separate sticky Call/WhatsApp dock. */
+  html body > .fab > :is(.wa,.top) {display:none!important}
+  html body > .fab {
+    bottom:calc(80px + env(safe-area-inset-bottom,0px))!important;
+    right:12px!important;width:46px!important;max-width:46px!important;
+  }
+  html body > .fab > :is(.ig,.fb,.phone) {
+    width:46px!important;height:46px!important;
+    min-width:46px!important;min-height:46px!important;
+    max-width:46px!important;max-height:46px!important;
+    flex-basis:46px!important;
+  }
+}
+
+/* Equal round buttons; keep the contact stack clear of the mobile sticky dock. */
+html body > .fab > .fb {background:#1877f2!important;color:#fff!important}
+html body > .fab > .fb svg {fill:currentColor}
+@media(max-width:850px) {
+  html body > .fab {gap:8px!important}
+  html body > .fab > :is(.ig,.fb,.phone) {display:grid!important}
+  html body > .fab > :is(.ig,.fb,.phone) svg {width:22px!important;height:22px!important}
+}
+
+/* Mobile stability: constrain the document, not intentional local carousels/tables. */
+@media (max-width:850px) {
+  html {width:100%;max-width:100%;overflow-x:hidden!important;overscroll-behavior-x:none}
+  body {width:100%;max-width:100%;margin-inline:0;overflow-x:hidden!important;overscroll-behavior-x:none}
+  @supports (overflow:clip) {
+    body {overflow-x:clip!important}
+  }
+  body main, body main > *, body .topbar, body footer {
+    min-width:0;max-width:100%;box-sizing:border-box
+  }
+  body :is(.g,.f,.tiles,.split,.booking-grid,.enquiry-form,.enquiry-options-grid,.nf-cols) > * {min-width:0}
+  body main :is(h1,h2,h3,p), body .nf-cols a {overflow-wrap:anywhere}
+  /* Prevent lateral reveal from moving the mobile page; keep the original jeep and smoke visible. */
+  html body .js .rv-l, html body .js .rv-r,
+  html.js body .rv-l, html.js body .rv-r {transform:none!important}
+  html body .hero .heroimage {transform:none!important;will-change:auto}
+  html body .wh .sc img, html body .wh .sun {animation:none!important}
+  html body .wild-story img {transform:none!important}
+  html body .wild-story strong {transform:none!important;opacity:1!important}
+  /* Preserve horizontal swiping inside the navigation, tables and carousels. */
+  body :is(#site-navigation,.tb,.rate-scroll) {max-width:100%;overscroll-behavior-x:contain}
+}
+
+/* Compact home-page booking form only; optional preferences are expandable. */
+html body.home-expanded #quote {padding:clamp(20px,3.2vw,36px) clamp(12px,4vw,48px)}
+html body.home-expanded #quote > h2 {
+  font-size:clamp(28px,4.5vw,44px)!important;line-height:1.1!important;
+  margin:0 auto 16px;text-align:center;
+}
+html body.home-expanded #quote .home-compact-form {
+  width:100%;max-width:1080px;min-width:0;box-sizing:border-box;
+  grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 14px;
+  align-items:end;
+}
+html body.home-expanded #quote .home-compact-form label {
+  display:flex;flex-direction:column;gap:4px;min-width:0;font-size:13px;line-height:1.25;
+}
+html body.home-expanded #quote .home-compact-form :is(input,select,textarea) {
+  width:100%;min-width:0;max-width:100%;height:44px;min-height:44px;
+  margin:0;padding:8px 10px;font-size:16px;line-height:1.2;box-sizing:border-box;
+}
+html body.home-expanded #quote .home-compact-form textarea {height:64px;resize:vertical}
+html body.home-expanded #quote .home-form-options {
+  min-width:0;margin:0;padding:0;border:1px solid #97783d;border-radius:10px;
+  background:#fffaf0;color:#22160a;
+}
+html body.home-expanded #quote .home-form-options > summary {
+  padding:11px 13px;cursor:pointer;color:#22160a!important;font-size:14px;font-weight:700;
+}
+html body.home-expanded #quote .home-form-options-grid {
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 14px;
+  padding:0 12px 12px;
+}
+html body.home-expanded #quote .home-compact-form > .w:last-child {text-align:center}
+html body.home-expanded #quote .home-compact-form > .w:last-child .mb {
+  width:min(100%,360px);min-height:44px;margin:0;padding:9px 16px;
+}
+html body.home-expanded #quote .home-compact-form > .w:last-child p {
+  font-size:12px;line-height:1.4;margin:7px auto 0;max-width:72ch;
+}
+@media(max-width:850px) {
+  html body.home-expanded #quote .home-compact-form,
+  html body.home-expanded #quote .home-form-options-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;
+  }
+  html body.home-expanded #quote .home-compact-form label {font-size:12px}
+  html body.home-expanded #quote .home-compact-form :is(input,select,textarea) {padding:7px 8px}
+  html body.home-expanded #quote .home-form-options-grid {padding:0 9px 10px}
+  html body.home-expanded #quote > h2 {margin-bottom:12px}
+}
+
+/* Editorial image replacements: no-photo edition */
+.photo-placeholder {
+  min-height: 180px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  background:
+    radial-gradient(ellipse at 72% 28%, rgba(190,166,112,.16), transparent 34%),
+    radial-gradient(ellipse at 22% 78%, rgba(113,143,111,.20), transparent 38%),
+    linear-gradient(135deg, #14271f 0%, #263b2d 54%, #101d18 100%);
+  border: 1px solid rgba(210,196,157,.20);
+}
+.photo-placeholder::before {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border: 1px solid rgba(222,211,177,.16);
+  border-radius: 50% 50% 44% 44%;
+  transform: rotate(-18deg);
+}
+.photo-placeholder::after {
+  content: "";
+  position: absolute;
+  width: 42%;
+  height: 1px;
+  background: rgba(222,211,177,.28);
+  transform: rotate(-28deg);
+}
+.photo-placeholder-mark {
+  z-index: 1;
+  color: rgba(239,231,207,.78);
+  font: 500 11px/1.2 sans-serif;
+  letter-spacing: .28em;
+}
