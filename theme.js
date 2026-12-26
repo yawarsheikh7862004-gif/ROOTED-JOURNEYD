@@ -1,8 +1,8 @@
 const bar=document.querySelector('.topbar');
 if(bar&&/(\/|index\.html)$/.test(location.pathname)){
-const t=['Ranthambore tiger safari','Jhalana leopard safari','Mukundra Hills','Hotel stays and transfers','Plan your dates with us'].map(x=>'<span>🐾 '+x+'</span>').join('');
+const t=['Ranthambore tiger safari','Jeep & Canter safari','Safari zones 1–10','Morning & afternoon shifts','Plan your Ranthambore visit'].map(x=>'<span>✦ '+x+'</span>').join('');
 document.querySelector('.hero')?.insertAdjacentHTML('afterend','<div class="at-strip" aria-hidden="true"><div>'+t+t+'</div></div>');}
-document.body.insertAdjacentHTML('beforeend',`<nav class="at-bar" aria-label="Quick contact"><a href="tel:+919602658904">Call now</a><a href="https://wa.me/919602658904">WhatsApp</a></nav>`);
+document.body.insertAdjacentHTML('beforeend',`<nav class="at-bar" aria-label="Quick contact"><a href="tel:+919216432486">Call now</a><a href="https://wa.me/919602658904">WhatsApp</a></nav>`);
 
 
 /* ===== luxe ===== */

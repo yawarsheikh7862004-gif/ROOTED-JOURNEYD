@@ -105,7 +105,7 @@
   m.addEventListener('click',e=>{if(e.target.closest('a,button')){toggle(false);if(e.target.closest('button'))b.focus();}});
   addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('on')){toggle(false);b.focus();}});
   const params=new URLSearchParams(location.search);
-  const parkMap={ranthambore:'Ranthambore',jhalana:'Jhalana',mukundra:'Mukundra Hills',current:'Ranthambore',chambal:'Chambal boat'};
+  const parkMap={ranthambore:'Ranthambore',jhalana:'Jhalana',mukundra:'Ranthambore',current:'Ranthambore',chambal:'Chambal boat'};
   const vehicleMap={jeep:'Jeep (Gypsy)',canter:'Canter',cruiser:'Cruiser'};
   const fieldLabels={name:'Name',phone:'WhatsApp number',park:'Reserve',date:'Date',indians:'Indian guests',foreigners:'Foreign guests',vehicle:'Vehicle',shift:'Shift',zone:'Zone preference',quota:'Booking type',extras:'Extras',email:'Email',notes:'Special requests'};
   document.querySelectorAll('form.wf').forEach(form=>{
