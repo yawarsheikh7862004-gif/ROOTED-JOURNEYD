@@ -1,0 +1,6 @@
+After uploading the changed HTML files, delete this obsolete page from your hosting root:
+
+photo-credits.html
+photo-credits (2).html
+
+These pages is no longer used because the website is not presenting AI-generated or credited photo assets.
