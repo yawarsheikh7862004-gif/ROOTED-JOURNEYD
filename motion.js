@@ -3,7 +3,7 @@
 const $=(q,el=document)=>el.querySelector(q), all=(q,el=document)=>Array.from(el.querySelectorAll(q))
 const on=(q,fn)=>all(q).forEach(el=>el.addEventListener('click',()=>fn(el)))
 const motion=matchMedia('(prefers-reduced-motion: no-preference)')
-const firstOpen=!$('#opening').hidden
+const firstOpen=$('#opening')&&!$('#opening').hidden
 if(firstOpen)setTimeout(()=>$('#opening').remove(),2000)
 if(motion.matches&&'IntersectionObserver'in window){
  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{

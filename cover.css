@@ -192,13 +192,13 @@
  .story .actions{padding-right:0}
 }
 .home .outro{position:relative;isolation:isolate;margin:0 calc(-1 * var(--gutter));padding:clamp(110px,10vw,220px) var(--gutter);border:0;overflow:hidden}
-.home .outro:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#05150f80,transparent 80%),linear-gradient(transparent 62%,#071a15),url(dusk.webp) 68% 50%/cover;z-index:-1}
+.home .outro:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#05150f80,transparent 80%),linear-gradient(transparent 62%,#071a15),url(img/ranthambhore-07-resting-tiger.webp) 68% 50%/cover;z-index:-1}
 .home .outro .circle{background:#081b1580;color:white}
 .home .outro .circle:hover{background:var(--ink)}
 .home .outro h2 em{display:block}
 @media(max-width:700px){
  .home .outro{padding:230px var(--gutter) 44px;gap:17px}
- .home .outro:before{background:linear-gradient(transparent 25%,#071a15 71%),url(dusk.webp) 76% top/auto 64% no-repeat}
+ .home .outro:before{background:linear-gradient(transparent 25%,#071a15 71%),url(img/ranthambhore-07-resting-tiger.webp) 76% top/auto 64% no-repeat}
  .home .outro .circle{right:23px}
 }
 .pager .circle{font:300 30px/1 Arial;padding-bottom:4px}
