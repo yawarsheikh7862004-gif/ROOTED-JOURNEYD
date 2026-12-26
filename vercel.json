@@ -195,6 +195,16 @@
       "source": "/ranthambore-price%20(1).html",
       "destination": "/ranthambore-price.html",
       "permanent": true
+    },
+    {
+      "source": "/ranthambore-tatkal-booking.html",
+      "destination": "/ranthambore-advance-booking.html",
+      "permanent": false
+    },
+    {
+      "source": "/ranthambore-current-booking.html",
+      "destination": "/ranthambore-advance-booking.html",
+      "permanent": false
     }
   ]
 }
