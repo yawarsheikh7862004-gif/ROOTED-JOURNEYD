@@ -596,7 +596,7 @@ button, input:where([type='button'], [type='reset'], [type='submit']), ::file-se
   border-color: color-mix(in oklab, #C47335 40%, transparent);
 }
 .border-canopy-800 {
-  border-color: #282218;
+  border-color: #2A4932;
 }
 .border-emerald-200 {
   border-color: var(--color-emerald-200);
@@ -641,25 +641,25 @@ button, input:where([type='button'], [type='reset'], [type='submit']), ::file-se
   background-color: color-mix(in oklab, #C47335 15%, transparent);
 }
 .bg-canopy-800 {
-  background-color: #282218;
+  background-color: #2A4932;
 }
 .bg-canopy-900 {
-  background-color: #1d1811;
+  background-color: #1E3524;
 }
 .bg-canopy-900\/90 {
-  background-color: color-mix(in oklab, #1d1811 90%, transparent);
+  background-color: color-mix(in oklab, #1E3524 90%, transparent);
 }
 .bg-canopy-950 {
-  background-color: #0e0c08;
+  background-color: #0E1A11;
 }
 .bg-canopy-950\/75 {
-  background-color: color-mix(in oklab, #0e0c08 75%, transparent);
+  background-color: color-mix(in oklab, #0E1A11 75%, transparent);
 }
 .bg-canopy-950\/85 {
-  background-color: color-mix(in oklab, #0e0c08 85%, transparent);
+  background-color: color-mix(in oklab, #0E1A11 85%, transparent);
 }
 .bg-canopy-950\/90 {
-  background-color: color-mix(in oklab, #0e0c08 90%, transparent);
+  background-color: color-mix(in oklab, #0E1A11 90%, transparent);
 }
 .bg-emerald-50 {
   background-color: var(--color-emerald-50);
@@ -686,7 +686,7 @@ button, input:where([type='button'], [type='reset'], [type='submit']), ::file-se
   background-color: var(--color-red-50);
 }
 .bg-sage-100 {
-  background-color: #f4efe2;
+  background-color: #E7EFE8;
 }
 .bg-white {
   background-color: var(--color-white);
@@ -708,11 +708,11 @@ button, input:where([type='button'], [type='reset'], [type='submit']), ::file-se
   background-image: linear-gradient(var(--tw-gradient-stops));
 }
 .from-canopy-950\/90 {
-  --tw-gradient-from: color-mix(in oklab, #0e0c08 90%, transparent);
+  --tw-gradient-from: color-mix(in oklab, #0E1A11 90%, transparent);
   --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
 }
 .via-canopy-950\/10 {
-  --tw-gradient-via: color-mix(in oklab, #0e0c08 10%, transparent);
+  --tw-gradient-via: color-mix(in oklab, #0E1A11 10%, transparent);
   --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-via-stops);
 }
@@ -949,13 +949,13 @@ button, input:where([type='button'], [type='reset'], [type='submit']), ::file-se
   color: #C47335;
 }
 .text-canopy-800 {
-  color: #282218;
+  color: #2A4932;
 }
 .text-canopy-900 {
-  color: #1d1811;
+  color: #1E3524;
 }
 .text-canopy-950 {
-  color: #0e0c08;
+  color: #0E1A11;
 }
 .text-emerald-400 {
   color: var(--color-emerald-400);
@@ -1110,7 +1110,7 @@ button, input:where([type='button'], [type='reset'], [type='submit']), ::file-se
 .hover\:bg-canopy-800 {
   &:hover {
     @media (hover: hover) {
-      background-color: #282218;
+      background-color: #2A4932;
     }
   }
 }
@@ -1176,7 +1176,7 @@ button, input:where([type='button'], [type='reset'], [type='submit']), ::file-se
 .hover\:text-canopy-900 {
   &:hover {
     @media (hover: hover) {
-      color: #1d1811;
+      color: #1E3524;
     }
   }
 }
@@ -1732,41 +1732,4 @@ button, input:where([type='button'], [type='reset'], [type='submit']), ::file-se
       --tw-scale-z: 1;
     }
   }
-}
-/* Editorial image replacements: no-photo edition */
-.photo-placeholder {
-  min-height: 180px;
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  position: relative;
-  background:
-    radial-gradient(ellipse at 72% 28%, rgba(190,166,112,.16), transparent 34%),
-    radial-gradient(ellipse at 22% 78%, rgba(113,143,111,.20), transparent 38%),
-    linear-gradient(135deg, #14271f 0%, #263b2d 54%, #101d18 100%);
-  border: 1px solid rgba(210,196,157,.20);
-}
-.photo-placeholder::before {
-  content: "";
-  position: absolute;
-  inset: 12%;
-  border: 1px solid rgba(222,211,177,.16);
-  border-radius: 50% 50% 44% 44%;
-  transform: rotate(-18deg);
-}
-.photo-placeholder::after {
-  content: "";
-  position: absolute;
-  width: 42%;
-  height: 1px;
-  background: rgba(222,211,177,.28);
-  transform: rotate(-28deg);
-}
-.photo-placeholder-mark {
-  z-index: 1;
-  color: rgba(239,231,207,.78);
-  font: 500 11px/1.2 sans-serif;
-  letter-spacing: .28em;
 }
