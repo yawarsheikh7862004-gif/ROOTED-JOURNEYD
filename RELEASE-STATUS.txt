@@ -1,0 +1,5 @@
+ATELIER Cinematic Website - Final Design Package
+Built from supplied ATELIER source and cinematic homepage draft.
+Includes original pages, menus, footer, policy pages, enquiry forms and animated homepage.
+IMPORTANT: Not deployed. End-to-end browser, mobile, form delivery, current permit rates, photo licensing and accessibility testing are required before production use.
+Autoplay sound may be blocked by browsers. Wildlife illustrations are not original wildlife photography.

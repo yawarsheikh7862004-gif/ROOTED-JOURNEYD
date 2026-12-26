@@ -1,0 +1,54 @@
+.journal{padding:70px 5% 12vh;background:#e9dfc6;color:#211c14}
+.journal>h2{text-align:center}
+.journal .page{position:sticky;top:calc(100px + var(--i)*16px);max-width:1040px;margin:0 auto 35vh;display:grid;grid-template-columns:1fr 1fr;height:min(540px,calc(100svh - 150px));background:#fdfbf3;border-radius:4px 14px 14px 4px;box-shadow:0 -8px 28px #1e191233;overflow:hidden;transform-origin:50% 0;transform:perspective(1400px) rotateX(calc(var(--p,0)*7deg)) scale(calc(1 - var(--p,0)*.05))}
+.journal .page:last-child{margin-bottom:0}
+.journal img{width:100%;height:100%;object-fit:cover;min-height:0}
+.journal .ruled{position:relative;padding:32px 30px 24px 64px;overflow:auto;line-height:32px;background:repeating-linear-gradient(transparent 0 31px,#9db4c955 31px 32px) local}
+.journal .ruled:before{content:"";position:absolute;left:46px;top:0;bottom:0;border-left:2px solid #c9736a88}
+.journal h3{font-size:34px;line-height:32px;margin:0 0 32px}
+.journal p,.journal ul{margin:0 0 32px}
+.journal ul{padding-left:18px}
+.journal li{opacity:0;transform:translateX(-14px);transition:.6s}
+.journal li:nth-child(2){transition-delay:.35s}
+.journal .seen li{opacity:1;transform:none}
+@media(max-width:760px){.journal .page{grid-template-columns:1fr;grid-template-rows:38% 62%;top:calc(82px + var(--i)*12px);height:calc(100svh - 130px)}.journal .ruled{padding:16px 18px 16px 46px}.journal .ruled:before{left:32px}.journal h3{font-size:27px}}
+@media(max-height:560px){.journal .page{position:static;height:auto;margin-bottom:24px;transform:none}}
+@media(prefers-reduced-motion:reduce){.journal .page{transform:none}.journal li{opacity:1;transform:none;transition:none}}
+
+/* Editorial image replacements: no-photo edition */
+.photo-placeholder {
+  min-height: 180px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  background:
+    radial-gradient(ellipse at 72% 28%, rgba(190,166,112,.16), transparent 34%),
+    radial-gradient(ellipse at 22% 78%, rgba(113,143,111,.20), transparent 38%),
+    linear-gradient(135deg, #14271f 0%, #263b2d 54%, #101d18 100%);
+  border: 1px solid rgba(210,196,157,.20);
+}
+.photo-placeholder::before {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border: 1px solid rgba(222,211,177,.16);
+  border-radius: 50% 50% 44% 44%;
+  transform: rotate(-18deg);
+}
+.photo-placeholder::after {
+  content: "";
+  position: absolute;
+  width: 42%;
+  height: 1px;
+  background: rgba(222,211,177,.28);
+  transform: rotate(-28deg);
+}
+.photo-placeholder-mark {
+  z-index: 1;
+  color: rgba(239,231,207,.78);
+  font: 500 11px/1.2 sans-serif;
+  letter-spacing: .28em;
+}

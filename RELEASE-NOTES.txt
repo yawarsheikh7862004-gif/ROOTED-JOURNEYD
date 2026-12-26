@@ -1,0 +1,1 @@
+Development preview, not launch-ready. New package pages, seven-step planner, navigation, footer, booking guide, gallery and journal placeholders. Pending: 5000-word researched policies and articles, official prices and schedules, image licensing, founder history, map, tracking, audio, full browser tests. Existing pages retain legacy content. Do not publish before verification.
