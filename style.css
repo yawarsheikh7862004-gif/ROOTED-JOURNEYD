@@ -28,6 +28,7 @@ footer{background:#0e0c09;color:#fff3da;padding:36px 6vw}footer a{color:#ffd27a}
 .fab i:after{content:'';position:absolute;inset:-4px;border-radius:50%;border:3px solid #25d366;animation:pulse 1.6s infinite}.fab .c i:after{border-color:#e8760f;animation-delay:.8s}
 .fab span{background:#fffaf0;color:#22160a;border:2px solid #22160a;border-radius:30px;padding:3px 10px;font-weight:800;font-size:.85rem;white-space:nowrap}.fab b{display:inline-block;animation:point .8s ease-in-out infinite}
 @keyframes point{50%{translate:7px 0}}@keyframes pulse{to{scale:1.5;opacity:0}}@keyframes ring{0%,70%,100%{rotate:0deg}75%,85%{rotate:14deg}80%,90%{rotate:-14deg}}
-body:has(#rjAnalyticsNotice:not([hidden])) .fab{flex-direction:row;bottom:212px;gap:8px}body:has(#rjAnalyticsNotice:not([hidden])) .fab i{width:52px;height:52px}footer{padding-bottom:180px}
+body:has(#rjAnalyticsNotice:not([hidden])) .fab{flex-direction:row;bottom:212px;gap:8px}.fab i{width:56px!important;height:56px!important}footer{padding-bottom:180px}
 .dis{margin:0;padding:5px 12px;background:#ffdf7e;color:#22160a;font-size:.74rem;line-height:1.35;text-align:center;border-bottom:2px solid #22160a}
 footer{text-align:center}.flogo{width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid #f4a62a}footer h3{margin:8px 0;font-size:1.6rem;color:#f4a62a}
+.dis a,.disc a{color:#8a3f0a!important}.rq small a{color:#ffd27a}.disc{background:#fffaf0;color:#22160a;border-block:2px solid #22160a;padding:12px 5vw;font-size:.85rem;text-align:center}
