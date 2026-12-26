@@ -1,0 +1,46 @@
+/* Final UI refinement: editorial contrast, mobile menu and reduced motion */
+:root{--final-gold:#d6b77a;--final-ivory:#f5ead7}
+.atelier-menu a{transition:color .25s ease,transform .25s ease;display:inline-block}
+.atelier-menu a:hover,.atelier-menu a:focus-visible{color:var(--final-gold);transform:translateX(8px)}
+.atelier-menu-launch:focus-visible,.atelier-menu a:focus-visible{outline:2px solid var(--final-gold);outline-offset:5px}
+footer a:hover,footer a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:720px){.atelier-menu-launch{top:72px;right:12px;padding:10px 12px}.atelier-menu{padding:90px 22px 30px;overflow-y:auto;align-items:flex-start}.atelier-menu a{line-height:1.25}}
+@media(prefers-reduced-motion:reduce){.atelier-menu,.atelier-menu a,.atelier-menu-launch .eye:before{transition:none!important}.atelier-trail *, .atelier-hero *{animation:none!important}}
+
+/* Editorial image replacements: no-photo edition */
+.photo-placeholder {
+  min-height: 180px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  background:
+    radial-gradient(ellipse at 72% 28%, rgba(190,166,112,.16), transparent 34%),
+    radial-gradient(ellipse at 22% 78%, rgba(113,143,111,.20), transparent 38%),
+    linear-gradient(135deg, #14271f 0%, #263b2d 54%, #101d18 100%);
+  border: 1px solid rgba(210,196,157,.20);
+}
+.photo-placeholder::before {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border: 1px solid rgba(222,211,177,.16);
+  border-radius: 50% 50% 44% 44%;
+  transform: rotate(-18deg);
+}
+.photo-placeholder::after {
+  content: "";
+  position: absolute;
+  width: 42%;
+  height: 1px;
+  background: rgba(222,211,177,.28);
+  transform: rotate(-28deg);
+}
+.photo-placeholder-mark {
+  z-index: 1;
+  color: rgba(239,231,207,.78);
+  font: 500 11px/1.2 sans-serif;
+  letter-spacing: .28em;
+}

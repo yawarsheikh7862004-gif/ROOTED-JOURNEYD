@@ -1,0 +1,9 @@
+*.zip
+*.py
+* (2).*
+* (3).*
+* (19).*
+*.txt
+!robots.txt
+*.md
+!fonts/dev-license.txt
