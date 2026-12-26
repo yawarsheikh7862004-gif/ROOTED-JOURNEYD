@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "/img/jeep-01-safari-jeep-front.webp",
+      "source": "/ranthambore-jeep-small.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -10,7 +10,7 @@
       ]
     },
     {
-      "source": "/img/jeep-01-safari-jeep-front.webp",
+      "source": "/ranthambore-jeep.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -19,7 +19,7 @@
       ]
     },
     {
-      "source": "/img/canter-04-group-safari.webp",
+      "source": "/ranthambore-canter.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-02-tiger-walking.webp",
+      "source": "/ranthambore-hero-640.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-02-tiger-walking.webp",
+      "source": "/ranthambore-hero-1200.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-06-tiger-portrait.webp",
+      "source": "/ranthambore-tiger-640.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-06-tiger-portrait.webp",
+      "source": "/ranthambore-tiger-1200.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-06-tiger-portrait.webp",
+      "source": "/ranthambore-tiger-v2-1200.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-02-tiger-walking.webp",
+      "source": "/ranthambore-hero-v2-800.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "source": "/img/canter-04-group-safari.webp",
+      "source": "/ranthambore-canter-v2.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-02-tiger-walking.webp",
+      "source": "/ranthambore-hero-v2-640.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-06-tiger-portrait.webp",
+      "source": "/ranthambore-tiger-v2-640.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-02-tiger-walking.webp",
+      "source": "/ranthambore-hero-v2-1200.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-02-tiger-walking.webp",
+      "source": "/ranthambore-hero-v2-480.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "source": "/img/jeep-01-safari-jeep-front.webp",
+      "source": "/ranthambore-jeep-v2.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "source": "/img/jeep-01-safari-jeep-front.webp",
+      "source": "/ranthambore-jeep-small-v2.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "source": "/img/ranthambhore-06-tiger-portrait.webp",
+      "source": "/ranthambore-tiger-v2-480.webp",
       "headers": [
         {
           "key": "Cache-Control",
