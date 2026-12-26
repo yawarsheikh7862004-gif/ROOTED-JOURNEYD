@@ -167,8 +167,8 @@
    a.addEventListener('click',()=>{
      const cards=Array.from(document.querySelectorAll('.rj-ex-card'))
      const service=cards.indexOf(a.closest('.rj-ex-card'))
-     if(service!==-1||a.closest('#safari-packages')){
-       const choice=service<0?7:service
+     if(service!==-1){
+       const choice=service
        services.forEach((box,i)=>box.checked=i===choice)
        services[choice].dispatchEvent(new Event('change',{bubbles:true}))
      }
